@@ -2,11 +2,11 @@
 
 ### Software Engineer | Backend Development | Applied AI
 
-I'm a Computer Science graduate specialising in Artificial Intelligence, currently working as an Associate Data Engineer at **Drizlaa Digital Solutions**.
+I'm a Computer Science graduate specialising in Artificial Intelligence, currently working as an **Associate Data Engineer at Drizlaa Digital Solutions**.
 
-I enjoy building backend systems, enterprise integrations, and AI-powered applications. My experience spans Python development, REST APIs, database-driven applications, data pipelines, and LLM-based solutions.
+I build backend services, enterprise data integrations, and practical AI-powered applications. My experience includes Python, C#/.NET, REST APIs, SQL databases, Azure data services, and LLM-based systems.
 
-Currently, I'm focused on strengthening my backend engineering skills while exploring practical applications of LLMs and AI systems.
+I'm particularly interested in **backend engineering and applied AI**—building reliable software and integrating AI where it solves a real problem.
 
 ---
 
@@ -17,88 +17,89 @@ Currently, I'm focused on strengthening my backend engineering skills while expl
 
 **Backend Development**
 - FastAPI, ASP.NET Core, REST APIs
-- Entity Framework Core, API Integration
+- SQLAlchemy, Entity Framework Core
 
 **Databases**
 - PostgreSQL, SQL Server, MySQL
 
 **Cloud & DevOps**
-- Microsoft Azure, Azure Blob Storage, Azure Data Factory
+- Microsoft Azure, Azure Blob Storage, Azure Data Factory, Azure Functions
 - Docker, Git, CI/CD
 
 **AI & Machine Learning**
 - LLM Applications, Retrieval-Augmented Generation (RAG)
-- Gemini API, Ollama, Vector Search
-- Sentence Transformers, BM25, OCR
+- Gemini API, Ollama, embeddings, vector search
+- BM25, document processing, OCR
 - Scikit-learn
 
 **Testing**
-- pytest, Automated Testing, API Testing
+- pytest, API testing, automated testing
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Resume Optimization System
-An AI-powered application that analyses resumes against job descriptions and provides evidence-grounded matching insights.
+### 1. [Resume Optimization System](https://github.com/jacobmathew627/resume-optimization-system)
+An AI-powered application that analyses resumes against job descriptions and provides explainable matching insights.
 
-- Implemented RAG with semantic embeddings and BM25 hybrid retrieval.
-- Integrated Gemini and local LLMs using Ollama.
-- Built job matching, skill-gap analysis, and resume recommendations.
-- Implemented PDF/DOCX processing and a Streamlit interface.
+- Implemented hybrid retrieval using semantic embeddings and BM25.
+- Integrated Gemini and local LLMs through Ollama.
+- Built job matching, skill-gap analysis, and evidence-based recommendations.
+- Added PDF/DOCX processing and a Streamlit interface.
 
 **Tech:** Python, RAG, Gemini API, Sentence Transformers, BM25, Ollama, Streamlit.
 
-[View Repository](https://github.com/jacobmathew627/resume-optimization-system)
-
-### 2. GeoAI Flood Risk & Urban Waterlogging Prediction
-A geospatial machine-learning project for estimating rainfall-conditioned flood risk.
+### 2. [GeoAI Flood Risk & Urban Waterlogging Prediction](https://github.com/jacobmathew627/GeoAIWaterloggingProject)
+A geospatial machine-learning project for estimating rainfall-conditioned flood and waterlogging risk.
 
 - Combined gradient-boosted models, terrain analysis, and runoff modelling.
 - Developed a FastAPI backend and Streamlit dashboard.
 - Applied spatial-block evaluation and probability calibration.
-- Implemented automated testing.
+- Included automated tests and Docker support.
 
 **Tech:** Python, FastAPI, Scikit-learn, GIS, Rasterio, Docker.
 
-[View My GitHub Repositories](https://github.com/jacobmathew627?tab=repositories)
+**[Live Demo](https://geoai-waterlogging-project.streamlit.app/)**
 
-### 3. Notepad – FastAPI Backend
-A full-stack application combining a Python backend with a React frontend.
+### 3. [Notepad — FastAPI Backend](https://github.com/jacobmathew627/notepad-fastapi-backend)
+A full-stack task-management application with a FastAPI backend and React frontend.
 
-- Developed backend functionality using FastAPI.
-- Integrated SQLAlchemy for database operations.
-- Explored AI assistant integration.
+- Implemented registration, JWT authentication, and user-scoped task operations.
+- Built task CRUD, due-date filters, and progress statistics.
+- Integrated AI-assisted summaries, task drafting, prioritisation, and chat.
 
-**Tech:** Python, FastAPI, React, Vite, SQLAlchemy.
+**Tech:** Python, FastAPI, SQLAlchemy, SQLite, React, Vite, JWT.
 
-[View Repository](https://github.com/jacobmathew627/notepad-fastapi-backend)
+### 4. [AI Engineering Micro Projects](https://github.com/jacobmathew627/ai-engineering-micro-projects)
+A collection of small Python engineering exercises, organised with source code, tests, and project tooling.
+
+**Tech:** Python, pytest, uv, GitHub Actions.
 
 ---
 
 ## 💼 Professional Experience
 
-**Associate Data Engineer – Drizlaa Digital Solutions**  
+**Associate Data Engineer — Drizlaa Digital Solutions**  
 *April 2026 – Present*
 
-- Develop and maintain backend services and REST APIs using C#/.NET, ASP.NET Core, and PostgreSQL.
-- Build database-backed features and implement application business logic.
-- Previously developed Python enterprise connectors and ETL pipelines integrating SAP HANA, SAP OData, and SQL Server with Azure.
+- Develop and maintain backend services, APIs, and database-backed application features.
+- Work with C#/.NET, ASP.NET Core, PostgreSQL, and application business logic.
+- Built Python enterprise connectors and ETL pipelines integrating SAP HANA, SAP OData, and SQL Server with Azure services.
 
-**Product Development Intern – Drizlaa Digital Solutions**  
+**Product Development Intern — Drizlaa Digital Solutions**  
 *December 2025 – March 2026*
 
-- Developed Python components integrating OCR and LLMs for document information extraction.
+- Developed Python components involving OCR and LLM-based document information extraction.
 - Contributed to RAG workflows, vector search, and API integrations.
 
 ---
 
 ## 🏆 Achievements
 
-- 🥉 Genesis Hackathon – 3rd Prize (2025)
-- 🥉 IEEEXtreme 18.0 – University Level 3rd Place (2025)
-- 🥉 IEEEXtreme 17.0 – University Level 3rd Place (2024)
-- AI For Everyone – DeepLearning.AI, Coursera
+- 🥉 Genesis Hackathon — 3rd Prize (2025)
+- 🥉 IEEEXtreme 18.0 — University Level 3rd Place (2025)
+- 🥉 IEEEXtreme 17.0 — University Level 3rd Place (2024)
+- AI For Everyone — DeepLearning.AI, Coursera
 
 ---
 
@@ -110,4 +111,4 @@ A full-stack application combining a Python backend with a React frontend.
 
 ---
 
-*Always interested in building useful software, learning new technologies, and solving real-world engineering problems.*
+*Interested in backend engineering, applied AI, and building useful, reliable software.*
